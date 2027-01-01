@@ -9,3 +9,5 @@ A round car minimap on an ESP32-S3. A phone app feeds it over Bluetooth LE. An o
 | Server | Self-hosted: accounts, groups, shared content |
 
 Roady is a prototype.
+
+Found a bug or have an idea? Open an issue in [getroady/feedback](https://github.com/getroady/feedback).
